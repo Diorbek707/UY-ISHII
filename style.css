@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #c5c5c5;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1e3a8a;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+}
+
+nav a:hover {
+  color: red;
+}
+
+.btn {
+  background: red;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+/* Title */
+.title {
+  background: red;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.card {
+  width: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card-header {
+  padding: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.card-body {
+  background: #f1f1f1;
+  padding: 20px;
+}
+
+.card-body h2 {
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+button {
+  background: gray;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: black;
+}
+
+/* Card Colors */
+.hover .card-header {
+  background: #20c997;
+}
+
+.hover .card-body {
+  background: #0047ff;
+  color: white;
+}
+
+.hover button {
+  background: red;
+  border: 2px solid green;
+}
+
+.active .card-header {
+  background: #007bff;
+}
+
+.nth .card-header {
+  background: #4f46e5;
+}
